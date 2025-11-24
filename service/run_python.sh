@@ -1,0 +1,1 @@
+sudo python3 /usr/local/bin/DNSSpoofDetector.py
